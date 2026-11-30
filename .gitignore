@@ -1,4 +1,9 @@
 .venv/
+.venv-l2/
+work/
+output/
+.env.*
+!.env.example
 __pycache__/
 .pytest_cache/
 *.pyc

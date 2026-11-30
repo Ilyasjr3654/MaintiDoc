@@ -1,0 +1,22 @@
+flowchart TD
+  C[Corpus PDF et inventaire] --> P[PyMuPDF : texte, tableaux, figures et pages]
+  P --> O{Page scannee ?}
+  O -- oui --> OCR[OCR local]
+  O -- non --> T[Decoupage par page]
+  OCR --> T
+  T --> B[BGE-M3 : vecteurs texte]
+  P --> V[CLIP multilingue : vecteurs images]
+  B --> Q[(Qdrant : index texte et visuel)]
+  V --> Q
+  P --> M[(MinIO : originaux et images prives)]
+  T --> DB[(PostgreSQL : metadonnees)]
+  U[Streamlit : question et photo] --> A[FastAPI : jeton et groupes serveur]
+  A --> E[Encodage question texte et image]
+  E --> F[Filtre Qdrant groupes_acces AVANT top-k]
+  F --> Q
+  Q --> R[Fusion RRF des trois listes]
+  R --> S[Top 5 : document, page, element et score]
+  S --> U
+  U --> I[Ouverture image ou original : controle ACL serveur]
+  I --> DB
+  I --> M

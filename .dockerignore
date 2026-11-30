@@ -1,0 +1,16 @@
+.git
+.env
+.env.*
+!.env.example
+.venv*
+__pycache__
+.pytest_cache
+tmp
+.tmp
+work
+output
+data/raw
+data/processed
+data/reranker
+livrable1_preparation
+*.zip

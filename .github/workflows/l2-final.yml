@@ -1,0 +1,75 @@
+name: Validation et ZIP L2
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  livrable:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OMP_NUM_THREADS: '4'
+      TOKENIZERS_PARALLELISM: 'false'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.head_ref || github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Outils de rendu et captures
+        run: |
+          pip install reportlab==4.4.5 Pillow==11.3.0 pymupdf==1.26.6 PyYAML==6.0.3 psutil==7.1.3 playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Services et dépendances imposés
+        run: |
+          python scripts/init_env.py
+          docker compose up -d --build
+      - name: Préchargement hors mesures
+        run: |
+          docker compose exec -T api python -u scripts/warm_models.py
+          docker compose exec -T api python -c "from ingestion import OCR; OCR('easyocr').read(__import__('PIL.Image',fromlist=['Image']).new('RGB',(300,100),'white'))"
+      - name: Benchmarking et sélection
+        run: |
+          docker compose exec -T api python scripts/benchmark_outils.py --kind all
+          python scripts/choisir_outils_l2.py
+      - name: Ingestion et évaluation des 20 questions
+        run: |
+          OCR=$(python -c "import json; print(json.load(open('eval/choix_outils.json'))['ocr'])")
+          docker compose exec -T api python scripts/ingest.py --corpus corpus/ --ocr "$OCR"
+          docker compose exec -T api python scripts/evaluer_recherche.py
+          docker compose exec -T api pytest tests -q --junitxml=eval/tests.xml
+          python scripts/analyser_l2.py
+          python scripts/auditer_corpus_l2.py
+      - name: Captures réelles et rapports
+        run: |
+          python scripts/capturer_l2.py
+          python scripts/build_l2_final.py
+          python scripts/verifier_l2_local.py
+          cp work/index_manifest.json eval/index_manifest.json
+      - name: Version et ZIP final
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add corpus/inventaire.csv config eval docs/veille
+          git add -f output/pdf/*_Rapport.pdf output/pdf/*_Veille.pdf
+          git commit -m 'Record measured L2 results and final reports'
+          git tag v0.2-L2
+          python scripts/package_l2.py
+          git add -f output/L2_MaintiDoc_KHARROUBI-LOULIDI.zip
+          git commit -m 'Package final L2 submission'
+          git push origin HEAD:${{ github.head_ref || github.ref_name }}
+          git push origin v0.2-L2
+      - name: Preuves et archive
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: L2-MaintiDoc-preuves
+          path: |
+            eval/
+            output/
+            work/index_manifest.json
+          retention-days: 14

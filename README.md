@@ -1,5 +1,9 @@
 # IA Distribuées — MaintiDoc BMW i3
 
+## Livrable 2 - recherche multimodale
+
+Le guide actuel est [README_L2.md](README_L2.md) : installation Docker Compose, corpus de simulation partageable, ingestion, recherche texte/photo, contrôle d'accès et évaluation. La validation complète et l'archive de remise sont produites par le workflow « Validation et ZIP L2 ». Les résultats mesurés sont versionnés dans `eval/` et la version rendue porte le tag `v0.2-L2`. La suite de cette page documente le pipeline historique L1.
+
 > Publication GitHub publique : les PDF BMW i3 curates, leurs images extraites et les jeux de donnees textuels derives restent locaux jusqu'a verification des droits de reutilisation. Le corpus de preparation contient donc uniquement les PDF synthetiques sur GitHub ; `inventaire.csv` marque les pieces BMW i3 a verifier. Les scripts permettent de reconstruire les donnees apres acquisition de sources autorisees.
 
 Projet de **collecte et constitution du dataset multimodal** pour MaintiDoc.
