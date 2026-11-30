@@ -35,6 +35,10 @@ counts={}
 for path in (root/'output'/'pdf').glob('L2*.pdf'):
     with pymupdf.open(path) as pdf:
         counts[path.name]=len(pdf)
+        if 'Veille' in path.name:
+            assert 3 <= len(pdf) <= 4, (path.name, len(pdf))
+        elif 'BROUILLON' not in path.name:
+            assert 8 <= len(pdf) <= 12, (path.name, len(pdf))
         thumbs=[]
         for i,page in enumerate(pdf):
             target=qa/f'{"veille" if "Veille" in path.name else "rapport"}_{i+1:02}.png'

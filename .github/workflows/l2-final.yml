@@ -7,7 +7,7 @@ permissions:
   contents: write
 jobs:
   livrable:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 90
     env:
       OMP_NUM_THREADS: '4'
@@ -72,4 +72,5 @@ jobs:
             eval/
             output/
             work/index_manifest.json
+            tmp/pdfs/l2/
           retention-days: 14
