@@ -2,7 +2,7 @@
   "status": "indexed",
   "elements": 118,
   "ocr": "tesseract",
-  "elapsed_seconds": 21.674322261999976,
+  "elapsed_seconds": 22.344673496999974,
   "text_elements": 58,
   "visual_elements": 60,
   "models": {
@@ -25,7 +25,7 @@
     }
   },
   "collections": {
-    "text": "maintidoc_text_bc8538c7f31f",
-    "image": "maintidoc_image_bc8538c7f31f"
+    "text": "maintidoc_text_f111a5cdacf5",
+    "image": "maintidoc_image_f111a5cdacf5"
   }
 }

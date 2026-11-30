@@ -2,6 +2,6 @@
   "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
   "cpu_count": 4,
   "ram_gib": 15.333553314208984,
-  "runner": "GitHub Actions 1000000008",
+  "runner": "GitHub Actions 1000000009",
   "device": "cpu"
 }

@@ -1,5 +1,5 @@
 component,option,status,quality,quality_metric,n,seconds,peak_rss_mb,license,decision,notes
-ocr,tesseract,ok,0.12112112112112113,CER (lower better),2,2.083036796999977,258.12890625,Apache-2.0,retenu,Qualité prioritaire ; temps utilisé pour départager une égalité. Mémoire et licence documentées.
-ocr,easyocr,ok,0.17217217217217218,CER (lower better),2,19.086360538999998,2132.01953125,Apache-2.0,ecarte,Qualité prioritaire ; temps utilisé pour départager une égalité. Mémoire et licence documentées.
-encodeur_texte_image,multilingual_clip,ok,0.4,Hit@5 visual,20,7.161182337000014,1462.89453125,Apache-2.0 texte; MIT image,retenu,Qualité prioritaire ; temps utilisé pour départager une égalité. Mémoire et licence documentées.
-encodeur_texte_image,xlm_clip,ok,0.25,Hit@5 visual,20,10.892309590999957,3365.2421875,MIT,ecarte,Qualité prioritaire ; temps utilisé pour départager une égalité. Mémoire et licence documentées.
+ocr,tesseract,ok,0.12112112112112113,CER (lower better),2,1.9333707850000224,262.53515625,Apache-2.0,retenu,Qualité prioritaire ; temps utilisé pour départager une égalité. Mémoire et licence documentées.
+ocr,easyocr,ok,0.17217217217217218,CER (lower better),2,19.494376654000007,2186.4140625,Apache-2.0,ecarte,Qualité prioritaire ; temps utilisé pour départager une égalité. Mémoire et licence documentées.
+encodeur_texte_image,multilingual_clip,ok,0.4,Hit@5 visual,20,7.114752106000026,1365.46484375,Apache-2.0 texte; MIT image,retenu,Qualité prioritaire ; temps utilisé pour départager une égalité. Mémoire et licence documentées.
+encodeur_texte_image,xlm_clip,ok,0.25,Hit@5 visual,20,11.100851547000048,3372.5078125,MIT,ecarte,Qualité prioritaire ; temps utilisé pour départager une égalité. Mémoire et licence documentées.
