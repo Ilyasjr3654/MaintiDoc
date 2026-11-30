@@ -1,5 +1,5 @@
 component,option,status,quality,quality_metric,n,seconds,peak_rss_mb,license,decision,notes
-ocr,tesseract,ok,0.12712712712712712,CER (lower better),2,2.6932901509999283,243.71875,Apache-2.0,pending,
-ocr,easyocr,ok,0.16816816816816818,CER (lower better),2,19.707586505999643,2124.3984375,Apache-2.0,pending,
-encodeur_texte_image,multilingual_clip,ok,0.35,Hit@5 visual,20,11.613070355999753,1282.66015625,Apache-2.0 texte; MIT image,pending,
-encodeur_texte_image,xlm_clip,ok,0.35,Hit@5 visual,20,23.485374669000066,3315.9921875,MIT,pending,
+ocr,tesseract,ok,0.12112112112112113,CER (lower better),2,2.083036796999977,258.12890625,Apache-2.0,retenu,Qualité prioritaire ; temps utilisé pour départager une égalité. Mémoire et licence documentées.
+ocr,easyocr,ok,0.17217217217217218,CER (lower better),2,19.086360538999998,2132.01953125,Apache-2.0,ecarte,Qualité prioritaire ; temps utilisé pour départager une égalité. Mémoire et licence documentées.
+encodeur_texte_image,multilingual_clip,ok,0.4,Hit@5 visual,20,7.161182337000014,1462.89453125,Apache-2.0 texte; MIT image,retenu,Qualité prioritaire ; temps utilisé pour départager une égalité. Mémoire et licence documentées.
+encodeur_texte_image,xlm_clip,ok,0.25,Hit@5 visual,20,10.892309590999957,3365.2421875,MIT,ecarte,Qualité prioritaire ; temps utilisé pour départager une égalité. Mémoire et licence documentées.

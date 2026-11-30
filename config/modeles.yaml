@@ -1,13 +1,12 @@
-# Resolve immutable Hugging Face revisions with scripts/lock_models.py before indexing.
+multilingual_clip:
+  image_id: sentence-transformers/clip-ViT-B-32
+  image_revision: main
+  text_id: sentence-transformers/clip-ViT-B-32-multilingual-v1
+  text_revision: main
+selected_visual: multilingual_clip
 text:
   id: BAAI/bge-m3
   revision: main
-multilingual_clip:
-  text_id: sentence-transformers/clip-ViT-B-32-multilingual-v1
-  text_revision: main
-  image_id: sentence-transformers/clip-ViT-B-32
-  image_revision: main
-# Second independent multilingual CLIP model, benchmarked via open_clip below.
 xlm_clip:
   model: xlm-roberta-base-ViT-B-32
   pretrained: laion5b_s13b_b90k
