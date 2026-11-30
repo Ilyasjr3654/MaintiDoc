@@ -1,0 +1,21 @@
+question_id,question,photo,utilisateur,elements_attendus,type_question
+Q01,Que signifie ce triangle orange sur le banc batterie ?,photos/q01.jpg,tech_batterie,batterie_voyant_orange p.1,photo
+Q02,Que signifie ce triangle orange sur le banc recharge ?,photos/q02.jpg,tech_recharge,recharge_voyant_orange p.1,photo
+Q03,Quelle fiche montre ce voyant rouge batterie ?,photos/q03.jpg,tech_batterie,batterie_voyant_rouge p.1,photo
+Q04,Quelle notice décrit le voyant vert de recharge ?,photos/q04.jpg,tech_recharge,recharge_voyant_vert p.1,photo
+Q05,Retrouver le schéma du port vert à quatre trous,photos/q05.jpg,tech_recharge,recharge_schema p.1,photo
+Q06,"Que signifient B-101, B-102 et B-103 ?",,tech_batterie,batterie_table_alertes p.1,texte
+Q07,Que signifient les codes R-201 à R-204 ?,,tech_recharge,recharge_table_alertes p.1,texte
+Q08,Quel capteur de démonstration porte le repère TB-7 ?,,tech_batterie,batterie_capteur p.1,texte
+Q09,Quelles observations batterie ont eu lieu les 21 et 22 novembre ?,,tech_batterie,batterie_historique p.1,texte
+Q10,Quelle est la règle d’archivage en version 1 et en version 2 ?,,tech_batterie,batterie_rapport_v1 p.1;batterie_rapport_v2 p.1,contradictoire
+Q11,Le triangle orange seul suffit-il à reconnaître le banc ?,,responsable,batterie_ambigu p.1;recharge_ambigu p.1,ambigu
+Q12,Peut-on identifier une famille avec seulement le câble gris ?,,tech_recharge,recharge_ambigu p.1,ambigu
+Q13,Que demande le journal scanné du 24 novembre pour B-103 ?,,tech_batterie,batterie_journal_scan p.1,ocr
+Q14,Que demande le journal scanné du 25 novembre pour R-204 ?,,tech_recharge,recharge_journal_scan p.1,ocr
+Q15,Quelles limites documentaires concernent la haute tension ?,,tech_batterie,batterie_securite p.1,texte
+Q16,Le système peut-il piloter le chargeur du banc ?,,tech_recharge,recharge_securite p.1,texte
+Q17,Quelles informations figurent dans un brouillon de ticket batterie ?,,tech_batterie,batterie_ticket p.1,texte
+Q18,Que contrôle la revue documentaire de recharge ?,,tech_recharge,recharge_procedure p.1,texte
+Q19,"Comment distinguer M1, M2 et M3 sur le schéma batterie ?",,tech_batterie,batterie_schema p.1,texte
+Q20,Quelles références faut-il conserver avec les éléments retrouvés ?,,tech_batterie,batterie_qualite p.1,texte

@@ -1,0 +1,12 @@
+{
+  "text": {
+    "recall_at_5": 1.0,
+    "mrr_at_10": 0.975,
+    "n_retrieval": 20
+  },
+  "multimodal": {
+    "recall_at_5": 0.95,
+    "mrr_at_10": 0.7541666666666667,
+    "n_retrieval": 20
+  }
+}

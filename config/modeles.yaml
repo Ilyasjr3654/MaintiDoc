@@ -1,0 +1,14 @@
+multilingual_clip:
+  image_id: sentence-transformers/clip-ViT-B-32
+  image_revision: main
+  text_id: sentence-transformers/clip-ViT-B-32-multilingual-v1
+  text_revision: main
+selected_visual: multilingual_clip
+text:
+  id: BAAI/bge-m3
+  revision: main
+xlm_clip:
+  model: xlm-roberta-base-ViT-B-32
+  pretrained: laion5b_s13b_b90k
+  repo_id: laion/CLIP-ViT-B-32-xlm-roberta-base-laion5B-s13B-b90k
+  revision: main

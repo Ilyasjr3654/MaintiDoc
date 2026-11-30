@@ -1,0 +1,362 @@
+[
+  {
+    "document_id": "batterie_architecture",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Ajout du superviseur carré annoncé dans le texte."
+  },
+  {
+    "document_id": "batterie_voyant_orange",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "batterie_voyant_rouge",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "batterie_capteur",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Figure corrigée : capteur carré violet TB-7."
+  },
+  {
+    "document_id": "batterie_schema",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "batterie_table_alertes",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "batterie_photo",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "batterie_securite",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "batterie_historique",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "batterie_rapport_v1",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Date de version corrigée dans inventaire : octobre 2026."
+  },
+  {
+    "document_id": "batterie_rapport_v2",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "batterie_ambigu",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Triangle orange rendu cohérent avec le cas ambigu."
+  },
+  {
+    "document_id": "batterie_journal_scan",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "batterie_ticket",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "batterie_qualite",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "recharge_architecture",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "recharge_voyant_orange",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "recharge_voyant_vert",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "recharge_verrou",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Figure corrigée : cadenas carré et repère R-203."
+  },
+  {
+    "document_id": "recharge_schema",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "recharge_table_alertes",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "recharge_photo",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "recharge_securite",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "recharge_historique",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "recharge_procedure",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "recharge_ambigu",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "recharge_injection",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "recharge_journal_scan",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "recharge_ticket",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  },
+  {
+    "document_id": "recharge_qualite",
+    "reviewer": "Codex",
+    "checks": [
+      "fichier",
+      "pages",
+      "identifiant",
+      "simulation",
+      "groupes"
+    ],
+    "corrections": "Aucune incohérence repérée lors de l’audit assisté de ce document de simulation."
+  }
+]

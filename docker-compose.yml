@@ -1,0 +1,55 @@
+name: maintidoc-l2
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.15.4
+    volumes: [qdrant_data:/qdrant/storage]
+    ports: ["127.0.0.1:6333:6333"]
+  postgres:
+    image: postgres:17.6
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-maintidoc}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-maintidoc}
+    volumes: [postgres_data:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      retries: 20
+  minio:
+    image: maintidoc-minio:2025-10-15
+    build:
+      context: .
+      dockerfile: Dockerfile.minio
+    command: server /data
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-maintidoc}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?Set MINIO_ROOT_PASSWORD in .env}
+    volumes: [minio_data:/data]
+  api:
+    image: maintidoc-app:0.2
+    build: .
+    env_file: .env
+    environment:
+      HF_HOME: /app/work/hf
+      HF_HUB_DISABLE_XET: "1"
+      TOKENIZERS_PARALLELISM: "false"
+      OMP_NUM_THREADS: "4"
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["./work:/app/work", "./eval:/app/eval", "./config:/app/config", "./corpus:/app/corpus", "./src:/app/src", "./scripts:/app/scripts", "./api.py:/app/api.py", "hf_cache:/root/.cache/huggingface"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      qdrant: {condition: service_started}
+      minio: {condition: service_started}
+  ui:
+    image: maintidoc-app:0.2
+    build: .
+    env_file: .env
+    command: streamlit run streamlit_app.py --server.address=0.0.0.0
+    volumes: ["./streamlit_app.py:/app/streamlit_app.py"]
+    ports: ["127.0.0.1:8501:8501"]
+    depends_on: [api]
+volumes:
+  qdrant_data:
+  postgres_data:
+  minio_data:
+  hf_cache:

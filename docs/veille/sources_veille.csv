@@ -1,0 +1,11 @@
+source_id,titre,auteur_ou_organisation,type,date_publication,url,themes,consulte_le,verifie_par
+S1,"M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",Chen et al.,article,2024-02-05,https://arxiv.org/abs/2402.03216,indexation;multilingue,2026-11-29,Assistant IA (consultation ciblée) ; relecture équipe à faire
+S2,Retrieval-Augmented Generation for Large Language Models: A Survey,Gao et al.,article,2023-12-18,https://arxiv.org/abs/2312.10997,evaluation;architecture,2026-11-29,Assistant IA (consultation ciblée) ; relecture équipe à faire
+S3,ColPali: Efficient Document Retrieval with Vision Language Models,Faysse et al.,article,2024-06-27,https://arxiv.org/abs/2407.01449,multimodal;pages,2026-11-29,Assistant IA (consultation ciblée) ; relecture équipe à faire
+S4,Lost in the Middle: How Language Models Use Long Contexts,Liu et al.,article,2023-07-06,https://arxiv.org/abs/2307.03172,contexte;evaluation,2026-11-29,Assistant IA (consultation ciblée) ; relecture équipe à faire
+S5,Active Retrieval Augmented Generation,Jiang et al.,article,2023-05-11,https://arxiv.org/abs/2305.06983,generation;recherche_active,2026-11-29,Assistant IA (consultation ciblée) ; relecture équipe à faire
+S6,Filtering; Hybrid Queries,Qdrant,documentation,,https://qdrant.tech/documentation/search/filtering/,acces;fusion,2026-11-29,Assistant IA (consultation ciblée) ; relecture équipe à faire
+S7,Splitting recursively,LangChain,documentation,,https://docs.langchain.com/oss/python/integrations/splitters/recursive_text_splitter,decoupage,2026-11-29,Assistant IA (consultation ciblée) ; relecture équipe à faire
+S8,Page,PyMuPDF,documentation,,https://pymupdf.readthedocs.io/en/latest/page.html,extraction;tableaux,2026-11-29,Assistant IA (consultation ciblée) ; relecture équipe à faire
+S9,clip-ViT-B-32-multilingual-v1,Sentence Transformers,carte_modele,,https://huggingface.co/sentence-transformers/clip-ViT-B-32-multilingual-v1,multimodal;licence,2026-11-29,Assistant IA (consultation ciblée) ; relecture équipe à faire
+S10,CLIP-ViT-B-32-xlm-roberta-base-laion5B-s13B-b90k,LAION,carte_modele,,https://huggingface.co/laion/CLIP-ViT-B-32-xlm-roberta-base-laion5B-s13B-b90k,multimodal;licence,2026-11-29,Assistant IA (consultation ciblée) ; relecture équipe à faire

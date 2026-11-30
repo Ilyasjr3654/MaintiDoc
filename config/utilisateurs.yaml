@@ -1,0 +1,10 @@
+users:
+  tech_batterie:
+    token_env: TOKEN_TECH_BATTERIE
+    groups: [techniciens_batterie]
+  tech_recharge:
+    token_env: TOKEN_TECH_RECHARGE
+    groups: [techniciens_recharge]
+  responsable:
+    token_env: TOKEN_RESPONSABLE
+    groups: [responsables]
