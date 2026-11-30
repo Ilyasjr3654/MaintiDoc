@@ -57,6 +57,10 @@ def main():
             shutil.copyfile(ROOT/src,results/name)
         shutil.copytree(ROOT/'eval'/'photos',results/'photos')
         shutil.copytree(ROOT/'eval'/'captures',results/'captures')
+        for rel in ['eval/metriques.json','eval/environnement.json','eval/choix_outils.json',
+                    'eval/audit_corpus.json','eval/verification_locale.json','work/index_manifest.json']:
+            src=ROOT/rel
+            if src.is_file(): shutil.copyfile(src,results/src.name)
         evalfile=ROOT/'eval'/'resultats_evaluation.csv'
         if evalfile.is_file(): shutil.copyfile(evalfile,results/evalfile.name)
         elif args.draft:

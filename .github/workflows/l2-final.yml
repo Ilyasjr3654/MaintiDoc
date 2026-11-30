@@ -63,6 +63,9 @@ jobs:
           git commit -m 'Package final L2 submission'
           git push origin HEAD:${{ github.head_ref || github.ref_name }}
           git push origin v0.2-L2
+      - name: Diagnostic des services
+        if: failure()
+        run: docker compose logs --no-color --tail 100 api ui > eval/services.log
       - name: Preuves et archive
         if: always()
         uses: actions/upload-artifact@v4
