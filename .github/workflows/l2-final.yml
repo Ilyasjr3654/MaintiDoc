@@ -57,7 +57,7 @@ jobs:
           git add corpus/inventaire.csv config eval docs/veille
           git add -f output/pdf/*_Rapport.pdf output/pdf/*_Veille.pdf
           git commit -m 'Record measured L2 results and final reports'
-          git tag v0.2-L2
+          git show-ref --verify --quiet refs/tags/v0.2-L2 || git tag v0.2-L2
           python scripts/package_l2.py
           git add -f output/L2_MaintiDoc_KHARROUBI-LOULIDI.zip
           git commit -m 'Package final L2 submission'
